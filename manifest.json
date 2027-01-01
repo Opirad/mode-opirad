@@ -1,0 +1,20 @@
+[
+  {
+    "id": "v1-ds3",
+    "title": "V1 / PIERCER Offline Edition",
+    "description": "Четыре профиля для Dark Souls III • Только одиночная игра. Переведите Steam в автономный режим и играйте локально.",
+    "details": "01   Стрельба     /     02   Движение     /     03   Стиль     /     04   От третьего лица\nПеред запуском прочитайте Guide.html рядом с START V1.exe.",
+    "requirements": "Dark Souls III (Steam) 1.15.2  •  Windows 10/11 x64  •  .NET Framework 4.8  •  Для камеры нужен Microsoft Visual C++ Redistributable x64.",
+    "released": "2027-01-01T12:09:45Z",
+    "category": "Мод   /   Dark Souls III",
+    "version": "1.0",
+    "icon": "v1.png",
+    "cover": "piercer.png",
+    "screenshots": [],
+    "url": "https://github.com/Opirad/mode-opirad/releases/download/ds3-v1.0.0/V1-DS3-Offline-1.0.zip",
+    "size": 37204927,
+    "sha256": "bfa2d861b5a0b862eb5a064ec780d61c78c0b9fe671c3990d639d4bf931ea65d",
+    "installType": "zip",
+    "exe": "V1 - DARK SOULS III/START V1.exe"
+  }
+]
