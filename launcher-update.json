@@ -1,7 +1,7 @@
 {
-  "version": "1.3.0",
-  "url": "https://github.com/Opirad/mode-opirad/releases/download/launcher-v1.3.0/OpiradLauncher-1.3-win-x64.zip",
-  "size": 721645,
-  "sha256": "5ec66999a79e69140922ce22534daec6b37ccbb17758b655aa2f366b544dc8e0",
+  "version": "1.4.0",
+  "url": "https://github.com/Opirad/mode-opirad/releases/download/launcher-v1.4.0/OpiradLauncher-1.4-win-x64.zip",
+  "size": 724694,
+  "sha256": "6db986128e3a18374d2664174ee44a1cb07aaca6f6edf0ad3f8eafd653716060",
   "releaseNotes": "Лия поселилась в боковой панели. Нажмите на неё, чтобы увидеть реплику. Маскота можно отключить в настройках."
 }
