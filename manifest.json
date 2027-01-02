@@ -21,21 +21,30 @@
   {
     "installType": "zip",
     "exe": "GoldShip.exe",
-    "size": 210264717,
-    "sha256": "4482c8aa7a094569506b3b558ba366ebbc73e43bf7ef6dcfbe80b97d98867f89",
-    "url": "https://github.com/Opirad/mode-opirad/releases/download/gold-ship-v1.4/package.zip",
-    "released": "2027-01-02T07:56:15Z",
+    "size": 429297000,
+    "sha256": "3aa37a6bb3a5ab156ed9de6090c36e0cf4853ba0d3bd1f5b1aad90c614531bc9",
+    "url": "https://github.com/Opirad/mode-opirad/releases/download/gold-ship-v2.0/package.zip",
+    "released": "2027-01-02T10:32:10Z",
     "id": "gold-ship",
-    "title": "Gold Ship — PGST",
-    "version": "1.4",
+    "title": "Gold Ship — PGST (2D + 3D)",
+    "version": "2.0",
     "category": "Мод / PUKEY GODDESS SHOT TRICK",
-    "description": "Замена Фамм на Gold Ship из Umamusume. Автоматическая установка и запуск игры через Opirad Launcher",
-    "details": "амена Фамм на Gold Ship с анимациями, спрайтами и липсинком.",
-    "requirements": "истемные требования: Windows 10/11 x64, установленная Steam-версия PUKEY GODDESS SHOT TRICK.",
-    "releaseNotes": "",
+    "description": "Замена Фамм на Gold Ship из Umamusume (2D-стиль Фамм + 3D-версия) с мини-лаунчером выбора стиля и анимациями 1-в-1.",
+    "details": "Неофициальная фанатская работа по PUKEY GODDESS SHOT TRICK и Umamusume.\nПри запуске открывается мини-лаунчер GoldShip.exe с выбором между новой тёмной матовой 2D-версией в стиле Фамм Суль (v2.0), классической 3D-версией (v1.6) и возвратом оригинальной Фамм.\nВсе 273 слота: 54 видео с хореографией рук 1-в-1, живой липсинк, 158 спрайтов, ивенты, концовки, картины и полная RU/EN локализация имени.",
+    "requirements": "Windows 10/11 x64 • .NET Framework 4.8 • Установленная Steam-версия PUKEY GODDESS SHOT TRICK.",
+    "releaseNotes": "Релиз 2.0 (2D + 3D):\n• Полный 2D-ререндер всех 273 слотов в тёмной матовой барной палитре с толстыми контурами Freestyle\n• Анимации 1-в-1 как у оригинальной Фамм Суль (finger guns, когти, прыжки, танец, тосты снизу, double peace signs, паника, руки за спиной в диалогах)\n• Бесшовный 2D-липсинк (24 рта, 1152/1152 проверок)\n• Мини-лаунчер GoldShip.exe для выбора между 2D (v2.0), 3D (v1.6) и возвратом оригинальной Фамм.",
     "icon": "v1.png",
     "cover": "gold-ship-cover.png",
-    "screenshots": [],
-    "coverUrl": "https://github.com/Opirad/mode-opirad/releases/download/gold-ship-v1.4/gold-ship-cover.png"
+    "screenshots": [
+      "gold-ship-shot1.png",
+      "gold-ship-shot2.png",
+      "gold-ship-shot3.png"
+    ],
+    "coverUrl": "https://github.com/Opirad/mode-opirad/releases/download/gold-ship-v2.0/gold-ship-cover.png",
+    "screenshotUrls": [
+      "https://github.com/Opirad/mode-opirad/releases/download/gold-ship-v2.0/gold-ship-shot1.png",
+      "https://github.com/Opirad/mode-opirad/releases/download/gold-ship-v2.0/gold-ship-shot2.png",
+      "https://github.com/Opirad/mode-opirad/releases/download/gold-ship-v2.0/gold-ship-shot3.png"
+    ]
   }
 ]
