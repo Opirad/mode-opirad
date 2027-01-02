@@ -17,5 +17,25 @@
     "installType": "zip",
     "exe": "V1 - DARK SOULS III/START V1.exe",
     "releaseNotes": ""
+  },
+  {
+    "installType": "zip",
+    "exe": "GoldShip.exe",
+    "size": 210264717,
+    "sha256": "4482c8aa7a094569506b3b558ba366ebbc73e43bf7ef6dcfbe80b97d98867f89",
+    "url": "https://github.com/Opirad/mode-opirad/releases/download/gold-ship-v1.4/package.zip",
+    "released": "2027-01-02T07:56:15Z",
+    "id": "gold-ship",
+    "title": "Gold Ship — PGST",
+    "version": "1.4",
+    "category": "Мод / PUKEY GODDESS SHOT TRICK",
+    "description": "Замена Фамм на Gold Ship из Umamusume. Автоматическая установка и запуск игры через Opirad Launcher",
+    "details": "амена Фамм на Gold Ship с анимациями, спрайтами и липсинком.",
+    "requirements": "истемные требования: Windows 10/11 x64, установленная Steam-версия PUKEY GODDESS SHOT TRICK.",
+    "releaseNotes": "",
+    "icon": "v1.png",
+    "cover": "gold-ship-cover.png",
+    "screenshots": [],
+    "coverUrl": "https://github.com/Opirad/mode-opirad/releases/download/gold-ship-v1.4/gold-ship-cover.png"
   }
 ]
